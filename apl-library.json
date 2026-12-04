@@ -1,0 +1,20 @@
+{
+  "name": "htmldocx",
+  "package": "htmldocx",
+  "version": "1.0.0",
+  "title": "مكتبة htmldocx — مكتبة htmldocx للغة APL للغة APL",
+  "description": "مكتبة htmldocx للغة APL. كلمات عربية للغة APL تلف حزمة htmldocx.",
+  "entry": "htmldocx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "htmldocx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "htmldocx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-htmldocx"
+}
